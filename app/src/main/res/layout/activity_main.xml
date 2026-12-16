@@ -1,0 +1,19 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:padding="12dp"
+    android:background="#101820" android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="LUMEN TRANSFER — Camera Receiver" android:textColor="#FFFFFF"
+        android:textSize="20sp" android:textStyle="bold" android:padding="8dp"/>
+    <androidx.camera.view.PreviewView android:id="@+id/previewView"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1"/>
+    <TextView android:id="@+id/statusText" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Meminta kebenaran kamera..."
+        android:textColor="#FFFFFF" android:textSize="16sp" android:padding="10dp"/>
+    <TextView android:id="@+id/bitsText" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Data: —"
+        android:textColor="#00E5A8" android:textSize="16sp" android:padding="10dp"/>
+    <Button android:id="@+id/resetButton" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Reset data"/>
+</LinearLayout>
