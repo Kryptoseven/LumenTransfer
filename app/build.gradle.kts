@@ -24,7 +24,7 @@ android {
 
     // Kotlin menggunakan JVM 17
     kotlinOptions {
-        jvmTarget = "17"
+        jvmTarget = "1.8"
     }
 }
 
